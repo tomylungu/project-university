@@ -1,0 +1,21 @@
+{
+  "name": "campus-market",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:app": "npm --workspace packages/app run start:web",
+    "install:all": "npm install --workspaces",
+    "start:mock": "node packages/server-mock/index.js",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {}
+}
